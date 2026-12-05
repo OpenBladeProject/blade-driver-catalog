@@ -34,8 +34,8 @@ model. `Applicable` means the cited source supports catalog applicability;
 `NotEstablished` means evidence is insufficient, not that the model is incompatible.
 Neither status grants runtime admission or installation authority.
 
-The 2026-11-29 review covers twenty-three OpenBlade models and all seven catalog
-artifacts, with 161 model/artifact decisions. RZ09-0508, RZ09-0510 and RZ09-0509
+The 2026-12-05 review covers twenty-four OpenBlade models and all seven catalog
+artifacts, with 168 model/artifact decisions. RZ09-0508, RZ09-0510 and RZ09-0509
 name THX V3 resources, so the cataloged V4/legacy stacks remain unestablished for
 them. RZ09-0529 names the exact V4 Native DLL, but its complete rznb11 codec
 binding and installation recipe remain unestablished.
@@ -48,6 +48,11 @@ plus BladeNative 1.0.10.1 and no THX resources. Their [product 630](../evidence/
 the reviewed manifest identities. All twenty-one decisions are `NotEstablished`;
 shared components do not establish complete driver or audio stack applicability.
 No runtime, driver-installation or physical-validation authority is added.
+
+RZ09-0406 / PID 0279 (product 633, Blade 17 Mid 2021) declares its own driver
+carrier at version 0.1.2.0, plus BladeNative 1.0.10.1 and no THX resources. Its
+[product 633](../evidence/source-reviews/rz09-0406.json) source pin retains the
+reviewed manifest identity. All seven decisions are `NotEstablished`.
 
 RZ09-0369 / PID 026F (product 623) declares its own driver carrier at version
 0.1.0.0, plus BladeNative 1.0.10.1 and no THX resources. Its
