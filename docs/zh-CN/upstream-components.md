@@ -25,7 +25,7 @@ SHA-256 和 Authenticode 签名。该下载只提供独立 DLL，不会安装 AP
 ## 审核全部受支持型号
 
 [`catalog/applicability.json`](../../catalog/applicability.json) 记录 OpenBlade
-全部二十三个型号，以及七个目录条目对每个型号的共 161 条审核结论。`Applicable` 表示来源
+全部二十四个型号，以及七个目录条目对每个型号的共 168 条审核结论。`Applicable` 表示来源
 支持其适用范围；`NotEstablished` 表示证据不足，并不表示不兼容。这些状态不
 授予安装或运行时设备控制权限。
 
@@ -36,6 +36,11 @@ SHA-256 和 Authenticode 签名。该下载只提供独立 DLL，不会安装 AP
 [产品 588](../../evidence/source-reviews/rz09-0314.json)的固定来源保留清单标识。
 全部二十一条结论均为 `NotEstablished`；共享组件不证明完整驱动或音频栈适用，
 此次审核不增加运行时、驱动安装或物理验证权限。
+
+2026-12-05 的审核新增 RZ09-0406 / PID 0279（产品 633，Blade 17 2021 年中款）。其专属驱动载体版本为
+0.1.2.0，另列 BladeNative 1.0.10.1，没有 THX 资源。
+[产品 633](../../evidence/source-reviews/rz09-0406.json)的固定来源保留清单标识。
+全部七条结论均为 `NotEstablished`。
 
 2026-11-29 的审核新增 RZ09-0369 / PID 026F（产品 623）。其专属驱动载体版本为
 0.1.0.0，另列 BladeNative 1.0.10.1，没有 THX 资源。

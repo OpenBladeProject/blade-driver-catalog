@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "reviewedAt": "2026-12-05",
+  "modelNumber": "RZ09-0406",
+  "usbIdentity": {
+    "vid": "1532",
+    "pid": "0279"
+  },
+  "source": {
+    "url": "https://apps.razer.com/synapse/products/633/mw/manifest.json",
+    "sha256": "E2EEF57D81A3B274FA7334A1A14D224CDBA27B82C78DD79E268C09306D1A959B",
+    "vendorBuild": "2609301506",
+    "vendorRevision": "0655e75d1a077c230d144e9d081da3f106ab3ac5"
+  },
+  "declaredResources": [
+    {
+      "name": "NormalDriver_PID0279Drv",
+      "version": "0.1.2.0",
+      "sha256": "CE3A8FB3D7C9A1F9B8D1700CE06ED2004A8D8BB4EDC11D0B6A6BA2943ACA77BF"
+    },
+    {
+      "name": "BladeDLL",
+      "version": "1.0.10.1",
+      "sha256": "87E07BF624706203EEA9925FC3EC1787AB7D097C3FC4F55009176E5B676077F1"
+    }
+  ],
+  "thxResources": [],
+  "artifactDecisions": "Seven NotEstablished decisions; shared dependencies do not establish applicability of a complete stack.",
+  "runtimeAuthority": "No driver installation, runtime API, or physical-validation authority is added."
+}
